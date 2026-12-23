@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#210009">
+<title>eiviji — art was the first language</title>
+<style>
+:root{--red:#7d071d;--deep:#190006;--cream:#fff7f3;--pink:#e6a2aa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#170006;color:var(--cream);font-family:Georgia,"Times New Roman",serif;min-height:100vh}
+#intro{position:fixed;inset:0;z-index:20;background:#fff;color:#171111;display:flex;align-items:center;justify-content:center;flex-direction:column;cursor:pointer;transition:opacity .8s ease,visibility .8s ease}
+#intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+#intro img{width:min(42vw,210px);height:auto;object-fit:contain;image-rendering:auto;animation:bob 1.5s ease-in-out infinite}
+#intro p{font:600 12px/1.4 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;margin:25px 0 0;color:#292323;animation:pulse 1.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes pulse{50%{opacity:.42}}
+main{min-height:100vh;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(23,0,7,.58),rgba(23,0,7,.82)),url("assets/red-rose-background.jpg") center/cover fixed}
+main:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,transparent 0,rgba(14,0,4,.32) 75%);pointer-events:none}
+.site{position:relative;z-index:1;max-width:1050px;margin:auto;padding:30px 24px 45px}
+.topline{display:flex;justify-content:space-between;align-items:center;font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#f0cbd0}
+.topline .dot{display:inline-block;width:6px;height:6px;background:#f0a3b0;border-radius:50%;margin-right:8px;box-shadow:0 0 12px #ff8fa5}
+.hero{min-height:calc(100vh - 90px);display:flex;align-items:center;justify-content:center;position:relative;padding:60px 0}
+.profile-card{width:min(100%,520px);text-align:center;padding:42px 35px 34px;border:1px solid rgba(255,220,225,.25);background:rgba(25,0,8,.38);backdrop-filter:blur(8px);box-shadow:0 22px 80px rgba(0,0,0,.25);position:relative}
+.profile-card:before,.profile-card:after{content:"✳";position:absolute;color:#e7a0aa;font-size:17px;opacity:.8}
+.profile-card:before{top:14px;left:17px}.profile-card:after{bottom:14px;right:17px}
+.avatar{width:124px;height:124px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,230,232,.8);padding:5px;background:rgba(255,255,255,.08);box-shadow:0 0 35px rgba(229,105,130,.18)}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:#e7aab3;margin:25px 0 9px}
+h1{font-size:clamp(42px,8vw,68px);font-weight:400;letter-spacing:-.045em;margin:0;color:#fff4f1}
+.quote{font-size:clamp(17px,3vw,22px);font-style:italic;color:#f0c4c9;margin:13px 0 27px}
+.rule{width:48px;height:1px;background:#d98b99;margin:0 auto 23px}
+.social{display:inline-flex;align-items:center;gap:10px;color:#fff4f1;text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;border:1px solid rgba(255,225,230,.4);padding:13px 19px;transition:.25s}
+.social:hover{background:#f6e5e7;color:#36000d;transform:translateY(-2px)}
+.decor{position:absolute;pointer-events:none;user-select:none;filter:drop-shadow(0 12px 20px rgba(0,0,0,.25))}
+.bouquet{width:clamp(145px,22vw,245px);left:2%;top:12%;transform:rotate(-12deg)}
+.dog{width:clamp(130px,20vw,220px);right:2%;bottom:8%;transform:rotate(8deg)}
+.music{position:fixed;z-index:5;right:22px;bottom:20px;display:flex;align-items:center;gap:12px;padding:12px 15px;border:1px solid rgba(255,225,230,.28);background:rgba(20,0,7,.78);backdrop-filter:blur(10px);font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.music button{border:0;background:none;color:#fff;font-size:15px;cursor:pointer;padding:0 4px}
+.music input{width:82px;accent-color:#e69aa7;cursor:pointer}
+.music span{color:#f1c5cb}
+footer{text-align:center;font:9px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,226,230,.55);padding:20px}
+@media(max-width:650px){.site{padding:22px 16px}.hero{min-height:calc(100vh - 70px);padding:30px 0 80px}.profile-card{padding:35px 20px}.bouquet{left:-20px;top:4%;width:130px;opacity:.82}.dog{right:-18px;bottom:4%;width:130px;opacity:.85}.music{right:12px;bottom:12px}.topline{font-size:8px}}
+</style>
+</head>
+<body>
+<section id="intro" aria-label="Click to enter">
+  <img src="assets/doodle-transparent.png" alt="Dancing doodle dog">
+  <p>click to enter</p>
+</section>
+
+<main>
+  <div class="site">
+    <div class="topline"><span><i class="dot"></i>fear eats the soul</span><span>eiviji · 01</span></div>
+    <section class="hero">
+      <img class="decor bouquet" src="assets/bouquet.webp" alt="A bouquet of red roses">
+      <article class="profile-card">
+        <img class="avatar" src="assets/profile.webp" alt="eiviji profile picture">
+        <p class="eyebrow">"not a lot, just forever"</p>
+        <h1>eiviji</h1>
+        <p class="quote">“art was the first language”</p>
+        <div class="rule"></div>
+        <a class="social" href="https://www.instagram.com/vdrxvnv_" target="_blank" rel="noopener noreferrer" aria-label="Visit eiviji on Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+          instagram
+        </a>
+      </article>
+      <img class="decor dog" src="assets/dog-rose.webp" alt="A little dog holding a rose">
+    </section>
+    <footer>Developed by alecs</footer>
+  </div>
+</main>
+
+<div class="music">
+  <button id="toggle" aria-label="Play or pause music">Ⅱ</button>
+  <span>now playing</span>
+  <input id="volume" type="range" min="0" max="1" step=".01" value=".28" aria-label="Music volume">
+</div>
+<audio id="song" src="assets/not-a-lot-just-forever.mp3" autoplay loop preload="auto"></audio>
+<script>
+const intro=document.getElementById('intro');
+const audio=document.getElementById('song');
+const toggle=document.getElementById('toggle');
+const volume=document.getElementById('volume');
+audio.volume=Number(volume.value);
+let entered=false;
+function enterSite(){
+  if(entered)return;
+  entered=true;
+  intro.classList.add('hide');
+  audio.play().then(()=>toggle.textContent='Ⅱ').catch(()=>toggle.textContent='▶');
+}
+intro.addEventListener('click',enterSite);
+intro.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enterSite()}});
+window.addEventListener('load',()=>{audio.play().then(()=>toggle.textContent='Ⅱ').catch(()=>toggle.textContent='▶')});
+toggle.addEventListener('click',()=>{if(audio.paused){audio.play().then(()=>toggle.textContent='Ⅱ').catch(()=>{});}else{audio.pause();toggle.textContent='▶';}});
+volume.addEventListener('input',()=>audio.volume=Number(volume.value));
+</script>
+</body>
+</html>
